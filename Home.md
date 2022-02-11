@@ -5,6 +5,8 @@ As with the linux kernel! I love these NCURSES UIs! :)
 And it feels exciting to discover the config options as it is and always was with the Linux kernel! :)
 ![](https://github.com/naelolaiz/test_esp32_timers/blob/master/doc/menuconfig.png)
 ![](https://github.com/naelolaiz/test_esp32_timers/blob/master/doc/menuconfig_2.png)
+### This is amazing!
+![](https://github.com/naelolaiz/test_esp32_timers/blob/master/doc/Screenshot_20220211_224338.png)
 
 ## Measuring
 ### Internal 8.5 MHz oscillator clock - 2949177e424df3e1daedf184b72e0ab3c5f76b5f
