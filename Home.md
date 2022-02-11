@@ -13,7 +13,7 @@ The purple line is a change in a pin on a ISR (using timer_isr_callback_add), wi
 The yellow line it is an extra task (priority level 5) in a while loop, waiting for a binary semaphore to be released by the ISR. No delay on the loop (watchdog disabled to prevent crashes). It shows a latency of 3uS approx., and a jitter of -300/+800 nS.
 ![](https://github.com/naelolaiz/test_esp32_timers/blob/master/doc/SDS00012.png)
 ### Internal 150KHz oscillator clock - a8b9f5f775a6e014462d2674502d73d5b8ddbfec
-![](menuconfig_150kHzRCOsc.png)
-![](scope_rc150khz_clock_source.png)
+![](https://github.com/naelolaiz/test_esp32_timers/blob/master/doc/menuconfig_150kHzRCOsc.png)
+![](https://github.com/naelolaiz/test_esp32_timers/blob/master/doc/scope_rc150khz_clock_source.png)
 
 
