@@ -1,7 +1,8 @@
 Welcome to the test_esp32_timers wiki!
 
 ## Configuring the options.
-As with the kernel linux! I love these NCURSES UIs! :)
+As with the linux kernel! I love these NCURSES UIs! :)
+And it feels exciting to discover the config options as it is and always was with the Linux kernel! :)
 ![](https://github.com/naelolaiz/test_esp32_timers/blob/master/doc/menuconfig.png)
 ![](https://github.com/naelolaiz/test_esp32_timers/blob/master/doc/menuconfig_2.png)
 
